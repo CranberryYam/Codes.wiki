@@ -1,8 +1,7 @@
 ## View
-add background_color, border and corner.
+add background_color, border and corner.<br />
 
-<img src="https://github.com/CranberryYam/Codes/blob/master/Andorid/view_3.png" width="400"/>
-
+<img src="https://github.com/CranberryYam/Codes/blob/master/Andorid/view_3.png" width="400"/><br />
 ```
 <shape xmlns:android="http://schemas.android.com/apk/res/android">
     <!-- View background color -->
@@ -22,4 +21,3 @@ add background_color, border and corner.
     </corners>
 </shape>
 ```
-
